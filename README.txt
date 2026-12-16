@@ -1,165 +1,123 @@
-# 🍲 FoodVai 2.0
+# FoodVai 2.0 — Share Food. Care People.
 
-\<h1 align="center">FOODVAI 2.0\</h1>
+A smart food donation and redistribution platform that connects Food Providers, NGOs and Volunteers to reduce food waste and help people in need.
 
-\<h2 align="center">SHARE FOOD. CARE PEOPLE.\</h2>
+**Tech:** HTML, CSS, JavaScript | Node.js + Express.js | MySQL | Leaflet | Google Gemini API
 
-\<p align="center">
-&#x20; \<b>A Smart Food Donation & Redistribution Platform\</b>
-\</p>
+**Team:** TechNova
 
-\<p align="center">
-&#x20; Connecting Food Providers, NGOs and Volunteers to Reduce Food Waste.
-\</p>
+## Roles
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Version-2.0-blue?style=for-the-badge](https://img.shields.io/badge/Version-2.0-blue?style=for-the-badge)">
-&#x20; \<img src="[https://img.shields.io/badge/Team-TechNova-purple?style=for-the-badge](https://img.shields.io/badge/Team-TechNova-purple?style=for-the-badge)">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Development-success?style=for-the-badge](https://img.shields.io/badge/Status-Development-success?style=for-the-badge)">
-\</p>
+| **Role** | **What they do** |
+|---|---|
+| Food Provider | Register, post food donations, manage requests and confirm distribution |
+| NGO | Find available food, request donations and confirm received food |
+| Volunteer | Discover pickup tasks, collect food and complete deliveries |
+| Admin | Approve donations, manage users, publish awards and monitor the platform |
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-orange?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-orange?style=flat-square\&logo=html5\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-blue?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-blue?style=flat-square\&logo=css3\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-yellow?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-yellow?style=flat-square\&logo=javascript\&logoColor=black)">
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-green?style=flat-square&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-green?style=flat-square\&logo=node.js\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-black?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-black?style=flat-square\&logo=express\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-blue?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-blue?style=flat-square\&logo=mysql\&logoColor=white)">
-\</p>
+The system uses role-based access control. Admin approval is required before donations become publicly available.
 
----
+## What's Included
 
-\<h2 align="center">🌍 ABOUT FOODVAI\</h2>
+### Phase 1 — Core Platform
 
-**FoodVai 2.0** is a smart food donation and redistribution platform designed to reduce food waste and connect food providers with NGOs and volunteers.
+- Food Provider, NGO and Volunteer registration/login.
+- English and Bangla language toggle.
+- Food donation posting with preparation time, deadline, pickup address and handling notes.
+- Admin approval and rejection workflow.
+- NGO food requests and donor request management.
+- Role-based dashboards and impact statistics.
 
-Our platform provides a complete system for food donation, approval, requesting, pickup and delivery.
+### Phase 2 — FoodRadar and Delivery
 
-### 🎯 Our Mission
+- Interactive FoodRadar map using Leaflet and OpenStreetMap.
+- Approved active donations list and map markers.
+- Optional browser geolocation and GPS coordinates.
+- Volunteer pickup task creation and claiming.
+- Delivery tracking: Picked Up → On The Way → Delivered.
+- In-app notifications for requests and delivery events.
+- Donor confirmation of final impact and beneficiary count.
 
-To reduce food waste and help people in need by connecting communities through technology.
+### Phase 3 — Smart Engagement
 
-\<h3 align="center">SHARE FOOD. CARE PEOPLE. ❤️\</h3>
+- Meet FoodAI powered by Google Gemini API.
+- Bangla, Banglish and English conversation support.
+- Recent conversation context and account-aware summaries.
+- Reward points for verified activities.
+- Community leaderboard and reward history.
+- Monthly and yearly awards for Best Donor, Best NGO and Best Volunteer.
+- Admin-published award winners with photos.
+- Searchable award archive and digital certificates.
+- MySQL-powered impact dashboard.
 
----
+### Smart Nearby Donation Alerts
 
-\<h2 align="center">✨ KEY FEATURES\</h2>
+- Location-based NGO and Volunteer matching.
+- Custom alert radius: 5, 10, 20 and 30 KM.
+- In-app notifications.
+- Optional email notifications using SMTP.
+- Duplicate alert prevention.
 
-\<h3>🥗 PHASE 1 — CORE PLATFORM\</h3>
+## Tech Stack
 
-- Food Provider, NGO and Volunteer Registration & Login
-- English and Bangla Language Toggle
-- Food Donation Posting
-- Admin Approval and Rejection System
-- NGO Food Request Management
-- Role-Based Dashboards
-- Impact Statistics
+| Technology | Purpose |
+|---|---|
+| HTML5 | Frontend structure |
+| CSS3 | UI design and styling |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | REST API |
+| MySQL | Database |
+| Leaflet | Interactive maps |
+| OpenStreetMap | Map data |
+| Google Gemini API | FoodAI assistant |
 
-\<h3>📍 PHASE 2 — FOODRADAR & DELIVERY\</h3>
+## Project Structure
 
-- Interactive FoodRadar Map
-- Leaflet and OpenStreetMap Integration
-- Nearby Donation Discovery
-- GPS-Based Location Support
-- Volunteer Pickup Task Management
-- Delivery Status Updates
-- In-App Notifications
-- Beneficiary Confirmation
+```text
+FoodVai/
+│
+├── public/                 # Frontend files
+│   ├── index.html
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── database/
+│   ├── foodvai.sql
+│   ├── upgrade-v2.sql
+│   └── upgrade-nearby-notifications.sql
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── server.js
+├── DEPLOY.md
+└── README.md
+```
 
-\<h3>🤖 PHASE 3 — SMART ENGAGEMENT\</h3>
+*The structure above is illustrative; adjust it to match the actual repository.*
 
-- Meet FoodAI Powered by Google Gemini
-- Bangla, Banglish and English Support
-- Reward Points System
-- Community Leaderboard
-- Monthly and Yearly Awards
-- Digital Certificate Generation
-- Searchable Award Archive
-- MySQL-Powered Impact Dashboard
+## How to Run
 
-\<h3>📧 SMART NEARBY DONATION ALERTS\</h3>
+Install Node.js 18+ and MySQL 8+ first.
 
-- Location-Based NGO and Volunteer Matching
-- Custom Alert Radius (5/10/20/30 KM)
-- In-App Notifications
-- Optional Email Notifications
-- Duplicate Alert Prevention
-
-\<h3>🏆 MY POINTS & REWARDS\</h3>
-
-- Personal Reward History
-- Monthly and Yearly Points
-- Role-Based Ranking
-- Latest 100 Point Transactions
-- Verified Activity-Based Rewards
-
----
-
-\<h2 align="center">🛠️ TECHNOLOGY STACK\</h2>
-
-\<table align="center">   \<tr>     \<th>Technology\</th>     \<th>Purpose\</th>   \</tr>   \<tr>     \<td>HTML5\</td>     \<td>Frontend Structure\</td>   \</tr>   \<tr>     \<td>CSS3\</td>     \<td>UI Design and Styling\</td>   \</tr>   \<tr>     \<td>JavaScript\</td>     \<td>Frontend Functionality\</td>   \</tr>   \<tr>     \<td>Node.js\</td>     \<td>Backend Runtime\</td>   \</tr>   \<tr>     \<td>Express.js\</td>     \<td>REST API Development\</td>   \</tr>   \<tr>     \<td>MySQL\</td>     \<td>Database Management\</td>   \</tr>   \<tr>     \<td>Leaflet\</td>     \<td>Interactive Maps\</td>   \</tr>   \<tr>     \<td>OpenStreetMap\</td>     \<td>Map Data\</td>   \</tr>   \<tr>     \<td>Google Gemini API\</td>     \<td>FoodAI Assistant\</td>   \</tr> \</table>
-
----
-
-\<h2 align="center">👥 USER ROLES\</h2>
-
-| Role             | Responsibilities                      |
-| ---------------- | ------------------------------------- |
-| 🥗 Food Provider | Donate surplus food                   |
-| 🏢 NGO           | Request available food                |
-| 🚚 Volunteer     | Collect and deliver food              |
-| 🛡️ Admin        | Manage platform and approve donations |
-
----
-
-\<h2 align="center">🔄 HOW FOODVAI WORKS\</h2>
-
-1. A Food Provider registers and posts a food donation.
-2. Admin reviews and approves the donation.
-3. NGOs discover available food through Find Food or FoodRadar.
-4. An NGO submits a food request.
-5. The Food Provider accepts or rejects the request.
-6. A Volunteer claims the pickup task.
-7. The Volunteer collects and delivers the food.
-8. The Food Provider confirms the beneficiary count.
-9. Eligible users receive reward points.
-
----
-
-\<h2 align="center">🚀 INSTALLATION & SETUP\</h2>
-
-\<h3>📌 Requirements\</h3>
-
-- Node.js 18+
-- MySQL 8+
-- npm
-
-\<h3>1️⃣ Clone Repository\</h3>
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/foodvai.git
 cd foodvai
 ```
 
-\<h3>2️⃣ Install Dependencies\</h3>
+**2. Database setup**
 
-```bash
-npm install
-```
-
-\<h3>3️⃣ Database Setup\</h3>
-
-**For a NEW database:**
-
-Import:
+For a new database, import:
 
 ```text
 database/foodvai.sql
 ```
 
-**For an EXISTING FoodVai database:**
-
-Back up your database first, then import:
+For an existing FoodVai database, back it up first and import:
 
 ```text
 database/upgrade-v2.sql
@@ -173,7 +131,7 @@ database/upgrade-nearby-notifications.sql
 
 Do not import both the new database schema and upgrade schema.
 
-\<h3>4️⃣ Environment Configuration\</h3>
+**3. Environment configuration**
 
 Copy `.env.example` to `.env` and configure:
 
@@ -187,11 +145,17 @@ JWT_SECRET=your_private_secret_key
 GEMINI_API_KEY=your_gemini_api_key
 ```
 
-Configure optional SMTP settings for email notifications.
+Configure SMTP credentials if email notifications are required.
 
-\<h3>5️⃣ Create Admin Account\</h3>
+**4. Install packages**
 
-Set the admin details in `.env`:
+```bash
+npm install
+```
+
+**5. Create Admin Account**
+
+Set admin information in `.env`:
 
 ```env
 ADMIN_NAME=Admin
@@ -208,172 +172,131 @@ npm run admin:create
 
 Remove the admin password from `.env` after account creation.
 
-\<h3>6️⃣ Start Application\</h3>
+**6. Start the server**
 
 ```bash
 npm start
 ```
 
-\<h3>🌐 Open in Browser\</h3>
+Open:
 
-```text
-http://localhost:3000
-```
+[http://localhost:3000](http://localhost:3000)
 
-**Important:** Do not open HTML files through Live Server. Run the Node.js server.
+Do not open frontend HTML through Live Server. Use the Node.js server.
 
----
+## Quick Test
 
-\<h2 align="center">🤖 MEET FOODAI\</h2>
+1. Register as a Food Provider and post a donation.
+2. Login as Admin and approve the donation.
+3. Register as an NGO and request the available food.
+4. Login as the Food Provider and accept the request.
+5. Register as a Volunteer and claim the pickup task.
+6. Update delivery status through Picked Up, On The Way and Delivered.
+7. Confirm beneficiary count as the Food Provider.
+8. Review impact statistics, reward points, leaderboard and notifications.
 
-FoodAI is an AI-powered conversational assistant integrated with Google Gemini API.
+## Reward System
 
-### Features
+| Verified Activity | Points |
+|---|---:|
+| Donor impact confirmation | +20 |
+| Volunteer delivery completion | +25 |
+| NGO receipt confirmation | +15 |
 
-- Bangla, Banglish and English Conversations
-- FoodVai Platform Guidance
-- Recent Conversation Context
-- Read-Only Account-Aware Summaries
-- Active FoodRadar Listing Information
+Points are awarded only after verified activities.
 
-### API Configuration
+## Meet FoodAI
 
-Get your API key:
+FoodAI is a conversational assistant powered by Google Gemini API.
 
-[https://aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+- Supports Bangla, Banglish and English.
+- Provides FoodVai platform guidance.
+- Uses recent conversation context.
+- Provides read-only account-aware summaries.
+- Can access a limited snapshot of active FoodRadar listings.
 
-Add it to your server `.env`:
+Get an API key from [Google AI Studio](https://aistudio.google.com/apikey).
+
+Add it to the server `.env`:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
-**Note:** FoodAI cannot create or approve donations, accept requests, assign tasks, modify points or publish awards.
+FoodAI cannot create donations, approve requests, assign tasks, modify points or publish awards.
 
----
+## Awards and Certificates
 
-\<h2 align="center">📡 MAIN API ENDPOINTS\</h2>
-
-| Method   | Endpoint                      | Purpose              |
-| -------- | ----------------------------- | -------------------- |
-| POST     | `/api/auth/register`          | Registration         |
-| POST     | `/api/auth/login`             | Login                |
-| GET      | `/api/auth/me`                | Current User         |
-| GET/POST | `/api/donations`              | Donations            |
-| GET      | `/api/donations/mine`         | My Donations         |
-| POST     | `/api/donations/:id/request`  | Request Food         |
-| PATCH    | `/api/donations/:id/complete` | Confirm Distribution |
-| GET      | `/api/requests`               | View Requests        |
-| PATCH    | `/api/requests/:id`           | Manage Requests      |
-| GET      | `/api/tasks`                  | View Tasks           |
-| POST     | `/api/tasks/:id/claim`        | Claim Delivery       |
-| PATCH    | `/api/tasks/:id/status`       | Update Delivery      |
-| GET      | `/api/notifications`          | Notifications        |
-| PATCH    | `/api/notifications/read-all` | Mark All Read        |
-| GET      | `/api/rewards`                | My Rewards           |
-| GET      | `/api/leaderboard`            | Leaderboard          |
-| GET      | `/api/awards`                 | Award Archive        |
-| POST     | `/api/ai/assist`              | FoodAI Assistant     |
-| GET      | `/api/impact`                 | Impact Statistics    |
-| GET      | `/api/health`                 | Server Health        |
-
----
-
-\<h2 align="center">🏅 REWARD SYSTEM\</h2>
-
-| Verified Activity             | Points |
-| ----------------------------- | -----: |
-| Donor Impact Confirmation     |    +20 |
-| Volunteer Delivery Completion |    +25 |
-| NGO Receipt Confirmation      |    +15 |
-
-Points are awarded only after verified activities.
-
----
-
-\<h2 align="center">🏆 AWARDS & DIGITAL CERTIFICATES\</h2>
-
-- Best Donor
-- Best NGO
-- Best Volunteer
-- Monthly and Yearly Awards
-- Admin-Published Winners
-- Unique Certificate ID
-- Printable Digital Certificates
-- Searchable Award Archive
-
-**Award Workflow:**
-
-1. Admin selects the award period and category.
-2. Admin selects the verified winner.
-3. Admin uploads the winner's photo with permission.
-4. The system generates a unique Certificate ID.
-5. The award appears on the public homepage.
-6. Users can view and save certificates as PDF.
+- Admin selects Monthly or Yearly award period.
+- Selects Best Donor, Best NGO or Best Volunteer.
+- Selects a verified winner and uploads their photo with permission.
+- The system generates a unique Certificate ID.
+- Current winners appear on the public homepage.
+- Previous awards remain searchable in the archive.
+- Certificates can be printed or saved as PDF.
 
 Winner selection is published by an admin after reviewing verified activity.
 
----
+## Main API Routes
 
-\<h2 align="center">🔐 SECURITY & PRIVACY\</h2>
+| Method | Endpoint | Purpose |
+|---|---|---|
+| POST | `/api/auth/register` | Registration |
+| POST | `/api/auth/login` | Login |
+| GET | `/api/auth/me` | Current user |
+| GET/POST | `/api/donations` | Donations |
+| POST | `/api/donations/:id/request` | Request food |
+| PATCH | `/api/donations/:id/complete` | Confirm distribution |
+| GET | `/api/requests` | View requests |
+| PATCH | `/api/requests/:id` | Manage requests |
+| GET | `/api/tasks` | View tasks |
+| POST | `/api/tasks/:id/claim` | Claim delivery |
+| PATCH | `/api/tasks/:id/status` | Update delivery |
+| GET | `/api/notifications` | Notifications |
+| GET | `/api/rewards` | My rewards |
+| GET | `/api/leaderboard` | Leaderboard |
+| GET | `/api/awards` | Award archive |
+| POST | `/api/ai/assist` | FoodAI assistant |
+| GET | `/api/impact` | Impact statistics |
+| GET | `/api/health` | Server health |
 
-- Role-Based Access Control
-- Private Environment Variables
-- Protected Admin Registration
-- Account-Specific Reward History
-- Optional Location Permissions
-- Server-Side AI API Key Management
-
-**Important Security Rules:**
+## Security Notes
 
 - Never upload `.env` to GitHub.
-- Never expose API keys in frontend JavaScript.
-- Use HTTPS before public launch.
-- Configure secure HTTP-only cookies and CSRF protection.
-- Add input validation, image scanning, audit logs and database backups.
+- Keep JWT secrets and Gemini API keys private.
+- Use server-side role validation.
+- Protect admin registration.
+- Use HTTPS and secure HTTP-only cookies in production.
+- Implement CSRF protection and strict input validation.
+- Scan uploaded images and maintain database backups.
 - Review privacy and moderation policies.
 
----
-
-\<h2 align="center">⚠️ IMPORTANT LIMITATIONS\</h2>
+## Important Limitations
 
 - FoodAI requires a valid server-side Gemini API key.
-- FoodRadar markers require latitude and longitude.
+- FoodRadar map markers require latitude and longitude.
 - Leaflet map tiles require internet access.
-- Notifications are in-app; email requires SMTP configuration.
+- Email notifications require SMTP configuration.
 - Uploaded food listings are not automatically safety-certified.
-- Food safety and delivery require real-world moderation.
+- Real-world food safety and delivery require moderation.
 
----
+## Publishing
 
-\<h2 align="center">👨‍💻 TEAM TECHNOVA\</h2>
+- Push the project to GitHub.
+- For Vercel deployment, follow `DEPLOY.md`.
+- Configure a cloud MySQL database.
+- Add environment variables in the hosting platform.
+- Never commit `.env` or private API keys.
 
-\<p align="center">
-&#x20; \<b>Project Contributors\</b>
-\</p>
+## About
 
-\<p align="center">
-&#x20; \<b>Md. Mehedi Hasan\</b>\<br>
-&#x20; \<b>Siam Ahmed Prottoy\</b>\<br>
-&#x20; \<b>Md. Nayeem-Ur-Rahman-Fardin\</b>
-\</p>
+**FoodVai 2.0**
 
----
+Project by **Team TechNova**
 
-\<h2 align="center">💙 OUR MISSION\</h2>
+- Md. Mehedi Hasan
+- Siam Ahmed Prottoy
+- Md. Nayeem-Ur-Rahman-Fardin
 
-\<p align="center">
-&#x20; We believe that food should never go to waste when someone needs it.
-&#x20; \<br>\<br>
-&#x20; FoodVai connects communities, supports NGOs and empowers volunteers
-&#x20; to build a better future.
-\</p>
-
-\<h1 align="center">SHARE FOOD. CARE PEOPLE. ❤️\</h1>
-
-\<p align="center">
-&#x20; Made with ❤️ by Team TechNova
-\</p>
-
-
+**SHARE FOOD. CARE PEOPLE. ❤️**
