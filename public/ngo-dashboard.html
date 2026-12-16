@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NGO Dashboard | FoodVai</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/foodvai-upgrade.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">F</span>
+        <span>
+            Food<span class="blue">Vai</span>
+            <small>SHARE FOOD. CARE PEOPLE.</small>
+        </span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="foodradar.html">FoodRadar</a>
+        <a href="index.html">Home</a>
+        <a class="active" href="ngo-dashboard.html">Dashboard</a>
+        <a href="food-details.html">Available Food</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a class="btn btn-outline" href="notifications.html">🔔 Notifications</a>
+    </div>
+</header>
+
+<main class="dashboard-wrap">
+    <div class="dash-head">
+        <div>
+            <span class="section-tag">NGO WORKSPACE</span>
+            <h1>NGO <em>Dashboard</em></h1>
+            <p class="muted">Find donations and manage your food requests.</p>
+        </div>
+        <a class="btn btn-blue" href="food-details.html">Browse Available Food →</a>
+    </div>
+
+    <div class="metric-grid">
+        <div class="metric-card">
+            <span>Available donations</span>
+            <strong data-ngo-stat="available">—</strong>
+            <small>Ready to request</small>
+        </div>
+
+        <div class="metric-card">
+            <span>My requests</span>
+            <strong data-ngo-stat="requests">—</strong>
+            <small>Across all statuses</small>
+        </div>
+
+        <div class="metric-card">
+            <span>Food received</span>
+            <strong data-ngo-stat="received">—</strong>
+            <small>Completed deliveries</small>
+        </div>
+
+        <div class="metric-card">
+            <span>People supported</span>
+            <strong data-ngo-stat="people">—</strong>
+            <small>Community impact</small>
+        </div>
+    </div>
+
+    <section class="panel">
+        <div class="panel-head">
+            <h2>Recent Food Donations</h2>
+            <a class="text-link" href="food-details.html">View all</a>
+        </div>
+
+        <div class="table-scroll">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food</th>
+                        <th>Location</th>
+                        <th>Quantity</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="ngoAvailableRows"><tr><td colspan="6">Browse FoodRadar to request available donations.</td></tr></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel" style="margin-top:22px"><div class="panel-head"><h2>My Food Requests</h2><a class="text-link" href="foodradar.html">Open FoodRadar</a></div><div id="ngoMyRequests" class="notice-list"><div class="empty-state">Your NGO requests will appear here.</div></div></section>
+    <section class="panel points-panel" style="margin-top:22px"><div class="panel-head"><div><span class="section-tag">YOUR CONTRIBUTION WALLET</span><h2>My Points & Rewards</h2></div><strong class="points-total"><span id="rewardPoints">0</span> pts</strong></div><div class="points-summary"><article><small>This month</small><strong id="monthlyPoints">0</strong><span>points earned</span><em id="monthlyRank">Not ranked yet</em></article><article><small>This year</small><strong id="yearlyPoints">0</strong><span>points earned</span><em id="yearlyRank">Not ranked yet</em></article></div><div class="points-history-head"><h3>Points history</h3><span>Only visible to you</span></div><div id="rewardEvents" class="notice-list"><div class="empty-state">Loading your verified points…</div></div><p class="muted-small points-note">Points are added for eligible activities after the platform records the relevant completion or confirmation.</p></section>
+
+<section class="panel" style="margin-top:22px"><div class="panel-head"><h2>Nearby Donation Alerts</h2><span class="status available">Smart matching</span></div><p class="muted">Choose your service area and distance to receive nearby food donation alerts by email and in your FoodVai notifications.</p><form class="demo-form" id="nearbySettingsForm"><div class="form-grid"><label class="span-two">Service area<input name="serviceArea" required placeholder="e.g. Ashulia, Savar, Dhaka"></label><label>GPS latitude (optional)<input name="latitude" type="number" step="any" placeholder="Latitude"></label><label>GPS longitude (optional)<input name="longitude" type="number" step="any" placeholder="Longitude"></label><label>Alert distance<select name="notificationRadiusKm"><option value="5">5 km</option><option value="10">10 km</option><option value="20">20 km</option><option value="30">30 km</option></select></label></div><button class="btn btn-outline" type="button" id="nearbyProfileLocationBtn">Use my current location</button><label class="check"><input type="checkbox" name="notificationsEnabled" value="true"> Enable nearby donation alerts (Email + Dashboard)</label><button class="btn btn-blue" type="submit">Save Alert Settings</button></form></section>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Donate Food | FoodVai</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/foodvai-upgrade.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">F</span>
+            <span>Food<span class="blue">Vai</span><small>SHARE FOOD. CARE PEOPLE.</small></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="ngo-dashboard.html">NGO Dashboard</a>
+            <a href="foodradar.html">FoodRadar</a>
+            <a href="notifications.html">Notifications</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a class="btn btn-outline" href="login.html">Login</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <div class="page-heading">
+            <span class="section-tag">MAKE A DIFFERENCE</span>
+            <h1>Donate <em>Food</em></h1>
+            <p>Share safe surplus food with people and communities who need it.</p>
+        </div>
+
+        <section class="panel form-panel">
+            <form class="demo-form" id="donationForm">
+                <div class="form-grid">
+                    <label>Food name
+                        <input name="foodName" required placeholder="e.g. Vegetable rice">
+                    </label>
+
+                    <label>Food category
+                        <select name="category" required>
+                            <option value="">Select category</option>
+                            <option value="meals">Cooked meals</option>
+                            <option value="fruit">Fruits & vegetables</option>
+                            <option value="bakery">Bakery</option>
+                            <option value="packaged">Packaged food</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </label>
+
+                    <label>Quantity
+                        <input name="quantity" required placeholder="e.g. 20 meal boxes">
+                    </label>
+
+                    <label>Prepared date & time
+                        <input name="preparedAt" type="datetime-local" required>
+                    </label>
+
+                    <label>Collection deadline
+                        <input name="deadline" type="datetime-local" required>
+                    </label>
+
+                    <label>Contact number
+                        <input name="contactNumber" type="tel" placeholder="+880..." required>
+                    </label>
+
+                    <label class="span-two">Pickup address
+                        <textarea name="pickupAddress" rows="3" placeholder="Enter full pickup address" required></textarea>
+                    </label>
+
+                    <label>Pickup latitude (optional)
+                        <input name="latitude" type="number" step="any" placeholder="e.g. 23.8103">
+                    </label>
+                    <label>Pickup longitude (optional)
+                        <input name="longitude" type="number" step="any" placeholder="e.g. 90.4125">
+                    </label>
+                    <div class="span-two"><button class="btn btn-outline" type="button" id="donationLocationBtn">Use my current pickup location</button><small class="muted">GPS helps FoodVai match this donation with nearby verified members.</small></div>
+                    <label class="span-two">Food safety / storage notes
+                        <textarea name="safetyNotes" rows="3" placeholder="Describe storage conditions and important information"></textarea>
+                    </label>
+                </div>
+
+                <label class="check">
+                    <input type="checkbox" required>
+                    I confirm that the food information is accurate and the food has been handled safely.
+                </label>
+
+                <button class="btn btn-blue" type="submit">Submit Food Donation →</button>
+            </form>
+        </section>
+        <section class="panel" style="margin-top:22px"><div class="panel-head"><h2>My Donation Status</h2></div><div class="table-scroll"><table><thead><tr><th>Food</th><th>Quantity</th><th>Status</th><th>Deadline</th><th>Impact</th></tr></thead><tbody id="myDonationRows"><tr><td colspan="5">Your donations will appear here after login.</td></tr></tbody></table></div></section>
+        <section class="panel" style="margin-top:22px"><div class="panel-head"><h2>NGO Requests for Your Donations</h2></div><div class="table-scroll"><table><thead><tr><th>Food</th><th>NGO</th><th>Quantity</th><th>Status</th><th>Action</th></tr></thead><tbody id="donorRequestRows"><tr><td colspan="5">Login to view requests.</td></tr></tbody></table></div></section>
+        <section class="panel points-panel" style="margin-top:22px"><div class="panel-head"><div><span class="section-tag">YOUR CONTRIBUTION WALLET</span><h2>My Points & Rewards</h2></div><strong class="points-total"><span id="rewardPoints">0</span> pts</strong></div><div class="points-summary"><article><small>This month</small><strong id="monthlyPoints">0</strong><span>points earned</span><em id="monthlyRank">Not ranked yet</em></article><article><small>This year</small><strong id="yearlyPoints">0</strong><span>points earned</span><em id="yearlyRank">Not ranked yet</em></article></div><div class="points-history-head"><h3>Points history</h3><span>Only visible to you</span></div><div id="rewardEvents" class="notice-list"><div class="empty-state">Login to view your points.</div></div><p class="muted-small points-note">Points are added after an eligible contribution is completed and confirmed.</p></section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

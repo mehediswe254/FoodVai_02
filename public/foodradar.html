@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>FoodRadar | FoodVai</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/foodvai-upgrade.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">F</span>
+            <span>
+                Food<span class="blue">Vai</span>
+                <small>SHARE FOOD. CARE PEOPLE.</small>
+            </span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="food-details.html">Find Food</a>
+            <a class="active" href="foodradar.html">FoodRadar</a>
+            <a href="food-donation.html">Donate Food</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a class="btn btn-outline" href="notifications.html">
+                🔔 Notifications
+            </a>
+        </div>
+
+    </header>
+
+    <main class="dashboard-wrap">
+
+        <div class="dash-head">
+
+            <div>
+                <span class="section-tag">LIVE FOOD RESCUE NETWORK</span>
+
+                <h1>Food<em>Radar</em></h1>
+
+                <p class="muted">
+                    Discover approved surplus-food donations and coordinate safe pickups.
+                </p>
+            </div>
+
+            <a class="btn btn-blue" href="food-donation.html">
+                + Post a Donation
+            </a>
+
+        </div>
+
+        <div class="pill-row" style="margin-bottom:18px">
+
+            <span class="pill">📍 Live map</span>
+            <span class="pill">⏱ Collection deadlines</span>
+            <span class="pill">🤝 NGO & volunteer network</span>
+
+        </div>
+
+        <div class="radar-layout">
+
+            <section class="panel">
+
+                <div class="panel-head">
+                    <h2>Nearby Food Map</h2>
+
+                    <button class="btn btn-outline small-btn" id="radarLocate">
+                        Use my location
+                    </button>
+                </div>
+
+                <div id="foodMap" class="radar-map"></div>
+
+                <p class="muted-small">
+                    Map pins appear when a donor provides coordinates. Donations without coordinates remain visible in the list.
+                </p>
+
+            </section>
+
+            <aside>
+
+                <div class="panel">
+
+                    <div class="panel-head">
+                        <h2>Available Rescues</h2>
+
+                        <button class="btn btn-outline small-btn" id="radarRefresh">
+                            Refresh
+                        </button>
+                    </div>
+
+                    <div id="radarList" class="radar-list">
+                        <div class="empty-state">
+                            Loading available food…
+                        </div>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        <section class="panel" style="margin-top:22px">
+
+            <div class="panel-head">
+                <h2>How FoodRadar Works</h2>
+            </div>
+
+            <div class="metric-grid">
+
+                <div class="metric-card">
+                    <span>1. Donor posts</span>
+                    <strong>🍱</strong>
+                    <small>
+                        Food details, safe handling notes and pickup deadline.
+                    </small>
+                </div>
+
+                <div class="metric-card">
+                    <span>2. NGO requests</span>
+                    <strong>🤝</strong>
+                    <small>
+                        Verified organizations request suitable donations.
+                    </small>
+                </div>
+
+                <div class="metric-card">
+                    <span>3. Volunteer collects</span>
+                    <strong>🚲</strong>
+                    <small>
+                        Volunteer claims a pickup and updates progress.
+                    </small>
+                </div>
+
+                <div class="metric-card">
+                    <span>4. Delivery confirmed</span>
+                    <strong>💚</strong>
+                    <small>
+                        Delivery status and impact are recorded.
+                    </small>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Admin Dashboard | FoodVai</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/foodvai-upgrade.css">
+
+    <style>
+        .award-admin-form {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px
+        }
+
+        .award-admin-form label {
+            display: grid;
+            gap: 6px;
+            font-size: 13px;
+            font-weight: 700
+        }
+
+        .award-admin-form input,
+        .award-admin-form select {
+            padding: 10px;
+            border: 1px solid #dce3ef;
+            border-radius: 8px;
+            min-width: 0
+        }
+
+        .award-admin-form button {
+            align-self: end
+        }
+
+        @media(max-width:650px) {
+            .award-admin-form {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">F</span>
+            <span>
+                Food<span class="blue">Vai</span>
+                <small>SHARE FOOD. CARE PEOPLE.</small>
+            </span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="foodradar.html">FoodRadar</a>
+            <a href="index.html">Home</a>
+            <a class="active" href="admin-dashboard.html">Admin Panel</a>
+            <a href="notifications.html">Notifications</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a class="btn btn-outline" href="login.html">Logout</a>
+        </div>
+
+    </header>
+
+    <main class="dashboard-wrap">
+
+        <div class="dash-head">
+
+            <div>
+                <span class="section-tag">PLATFORM MANAGEMENT</span>
+                <h1>Admin <em>Dashboard</em></h1>
+                <p class="muted">
+                    Monitor platform activity and manage the community.
+                </p>
+            </div>
+
+            <span class="status available">System overview</span>
+
+        </div>
+
+        <div class="metric-grid">
+
+            <div class="metric-card">
+                <span>Total users</span>
+                <strong data-admin-stat="users">0</strong>
+                <small>All registered roles</small>
+            </div>
+
+            <div class="metric-card">
+                <span>Food donations</span>
+                <strong data-admin-stat="donations">0</strong>
+                <small>All-time records</small>
+            </div>
+
+            <div class="metric-card">
+                <span>Pending requests</span>
+                <strong data-admin-stat="pending">0</strong>
+                <small>Need review</small>
+            </div>
+
+            <div class="metric-card">
+                <span>Active volunteers</span>
+                <strong data-admin-stat="volunteers">0</strong>
+                <small>Currently registered</small>
+            </div>
+
+        </div>
+
+        <section class="panel">
+
+            <div class="panel-head">
+                <h2>Recent Platform Activity</h2>
+
+                <button
+                    class="btn btn-outline small-btn"
+                    id="exportReportBtn">
+                    Export report
+                </button>
+            </div>
+
+            <div class="table-scroll">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Food</th>
+                            <th>Donor</th>
+                            <th>Quantity</th><th>Deadline</th>
+                            <th>Moderation</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminPendingRows">
+                        <tr>
+                            <td colspan="5">Loading pending donations…</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <section class="panel" style="margin-top:22px" id="awardAdminPanel">
+
+            <div class="panel-head">
+                <h2>Publish Award Winner</h2>
+                <span class="muted">
+                    Upload winner photo and publish a permanent certificate
+                </span>
+            </div>
+
+            <form id="awardPublishForm" class="award-admin-form">
+
+                <label>
+                    Award period
+                    <select id="awardType" required>
+                        <option value="monthly">Monthly</option>
+                        <option value="yearly">Yearly</option>
+                    </select>
+                </label>
+
+                <label>
+                    Category
+                    <select id="awardCategory" required>
+                        <option value="donor">Best Donor</option>
+                        <option value="ngo">Best NGO</option>
+                        <option value="volunteer">Best Volunteer</option>
+                    </select>
+                </label>
+
+                <label>
+                    Winner
+                    <select id="awardWinner" required>
+                        <option value="">Loading users…</option>
+                    </select>
+                </label>
+
+                <label>
+                    Winner display name
+                    <input
+                        id="awardWinnerName"
+                        type="text"
+                        maxlength="120"
+                        placeholder="Auto-filled from selected account"
+                        required>
+                </label>
+
+                <label>
+                    Year
+                    <input
+                        id="awardYear"
+                        type="number"
+                        min="2020"
+                        max="2100"
+                        required>
+                </label>
+
+                <label>
+                    Month
+                    <select id="awardMonth" required>
+                        <option value="">Select month</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                    </select>
+                </label>
+
+                <label>
+                    Winner photo
+                    <input
+                        id="awardWinnerPhoto"
+                        type="file"
+                        accept="image/*"
+                        required>
+                </label>
+
+                <button class="btn btn-blue" type="submit">
+                    Publish Winner & Certificate
+                </button>
+
+            </form>
+
+            <p class="muted-small">
+                Only publish after winner verification and permission to display their photo. Published certificates remain in the public archive.
+            </p>
+
+        </section>
+
+        <section class="panel" style="margin-top:22px">
+
+            <div class="panel-head">
+                <h2>Community Accounts</h2>
+                <span class="muted">
+                    Review NGO, volunteer and donor profiles
+                </span>
+            </div>
+
+            <div class="table-scroll">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Verification</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminUserRows">
+                        <tr>
+                            <td colspan="5">Loading accounts…</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
